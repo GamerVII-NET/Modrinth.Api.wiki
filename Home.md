@@ -1,0 +1,3 @@
+# Modrinth API Unofficial Documentation
+
+Welcome to the unofficial Modrinth API documentation for C#! This API is designed to interact with the Modrinth service, a platform dedicated to Minecraft mods and plugins. Please note that this documentation is unofficial and not affiliated with the official Modrinth project. It provides a C# wrapper for the Modrinth API, allowing developers to integrate Modrinth functionality into their applications.
